@@ -37,7 +37,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Build over ice, add Jameson and ginger ale, then stir gently.",
     "inventoryNote": "From your inventory: Jameson; Canada Dry ginger ale.",
     "published": true,
-    "photo": "assets/cocktail-artwork/jameson-ginger.svg"
+    "photo": "assets/cocktail-artwork/jameson-ginger.jpg"
   },
   {
     "id": "jameson-highball",
@@ -56,7 +56,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Pour whiskey over ice, top with soda and express lemon peel.",
     "inventoryNote": "From your inventory: Jameson. Pick up: Soda water, lemon.",
     "published": true,
-    "photo": "assets/cocktail-artwork/jameson-highball.svg"
+    "photo": "assets/cocktail-artwork/jameson-highball.jpg"
   },
   {
     "id": "whiskey-sour",
@@ -75,7 +75,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake with ice and strain over fresh ice or into a coupe. If using egg white, dry-shake first.",
     "inventoryNote": "From your inventory: Angel’s Envy or Jack Daniel’s. Pick up: Lemons, simple syrup, egg (optional).",
     "published": true,
-    "photo": "assets/cocktail-artwork/whiskey-sour.svg"
+    "photo": "assets/cocktail-artwork/whiskey-sour.jpg"
   },
   {
     "id": "manhattan",
@@ -94,7 +94,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir with ice until cold. Strain into a chilled coupe; garnish.",
     "inventoryNote": "From your inventory: Whiskey; orange bitters; Luxardo cherries. Pick up: Sweet vermouth.",
     "published": true,
-    "photo": "assets/cocktail-artwork/manhattan.svg"
+    "photo": "assets/cocktail-artwork/manhattan.jpg"
   },
   {
     "id": "rob-roy",
@@ -112,7 +112,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir with ice until chilled; strain into a chilled coupe.",
     "inventoryNote": "From your inventory: Johnnie Walker Black or Green; orange bitters. Pick up: Sweet vermouth.",
     "published": true,
-    "photo": "assets/cocktail-artwork/rob-roy.svg"
+    "photo": "assets/cocktail-artwork/rob-roy.jpg"
   },
   {
     "id": "godfather",
@@ -130,7 +130,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Build over ice and stir briefly.",
     "inventoryNote": "From your inventory: Johnnie Walker, Glenlivet or Laphroaig; Disaronno.",
     "published": true,
-    "photo": "assets/cocktail-artwork/godfather.svg"
+    "photo": "assets/cocktail-artwork/godfather.jpg"
   },
   {
     "id": "boulevardier",
@@ -149,7 +149,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir with ice. Strain over a large cube; express orange peel.",
     "inventoryNote": "From your inventory: Angel’s Envy; Aperol for a softer variation. Pick up: Sweet vermouth, Campari or bitter aperitivo, orange.",
     "published": true,
-    "photo": "assets/cocktail-artwork/boulevardier.svg"
+    "photo": "assets/cocktail-artwork/boulevardier.jpg"
   },
   {
     "id": "penicillin",
@@ -168,7 +168,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake first three ingredients with ice. Strain over ice; float peated Scotch.",
     "inventoryNote": "From your inventory: Johnnie Walker Black; Laphroaig Quarter Cask. Pick up: Lemon, honey, ginger.",
     "published": true,
-    "photo": "assets/cocktail-artwork/penicillin.svg"
+    "photo": "assets/cocktail-artwork/penicillin.jpg"
   },
   {
     "id": "rusty-nail",
@@ -186,7 +186,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Build over ice and stir gently.",
     "inventoryNote": "From your inventory: Johnnie Walker Black, Blue or Green. Pick up: Drambuie.",
     "published": true,
-    "photo": "assets/cocktail-artwork/rusty-nail.svg"
+    "photo": "assets/cocktail-artwork/rusty-nail.jpg"
   },
   {
     "id": "lolas-rose",
