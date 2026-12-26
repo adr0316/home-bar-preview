@@ -225,7 +225,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Pour peach whisky over ice, top with ginger ale and stir.",
     "inventoryNote": "From your inventory: Crown Royal Peach; Canada Dry. Pick up: Lime (optional).",
     "published": true,
-    "photo": "assets/cocktail-artwork/peach-royal-ginger.svg"
+    "photo": "assets/cocktail-artwork/peach-royal-ginger.jpg"
   },
   {
     "id": "peach-bellini",
@@ -243,7 +243,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Add schnapps and purée to flute. Top slowly with chilled sparkling wine.",
     "inventoryNote": "From your inventory: De Kuyper Peachtree; sparkling wine. Pick up: Peach purée or ripe peach.",
     "published": true,
-    "photo": "assets/cocktail-artwork/peach-bellini.svg"
+    "photo": "assets/cocktail-artwork/peach-bellini.jpg"
   },
   {
     "id": "pineapple-rum-punch",
@@ -263,7 +263,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake with ice and pour into an ice-filled glass.",
     "inventoryNote": "From your inventory: Bacardi Superior; Dole pineapple; Giroux grenadine. Pick up: Lime.",
     "published": true,
-    "photo": "assets/cocktail-artwork/pineapple-rum-punch.svg"
+    "photo": "assets/cocktail-artwork/pineapple-rum-punch.jpg"
   },
   {
     "id": "amaretto-sour",
@@ -282,7 +282,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake with ice and strain over fresh ice.",
     "inventoryNote": "From your inventory: Disaronno; Angel’s Envy or Jack Daniel’s. Pick up: Lemon, simple syrup.",
     "published": true,
-    "photo": "assets/cocktail-artwork/amaretto-sour.svg"
+    "photo": "assets/cocktail-artwork/amaretto-sour.jpg"
   },
   {
     "id": "aperol-spritz",
@@ -302,7 +302,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Build over ice, add sparkling wine, Aperol and soda; stir once.",
     "inventoryNote": "From your inventory: Aperol; sparkling wine or Moscato d’Asti. Pick up: Soda water, orange.",
     "published": true,
-    "photo": "assets/cocktail-artwork/aperol-spritz.svg"
+    "photo": "assets/cocktail-artwork/aperol-spritz.jpg"
   },
   {
     "id": "paloma",
@@ -321,7 +321,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Build over ice, stir briefly, garnish with lime.",
     "inventoryNote": "From your inventory: DeLeon, Lokita, Casamigos or Casa Maestri. Pick up: Grapefruit soda, lime.",
     "published": true,
-    "photo": "assets/cocktail-artwork/paloma.svg"
+    "photo": "assets/cocktail-artwork/paloma.jpg"
   },
   {
     "id": "lemon-drop",
@@ -340,7 +340,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake with ice; strain into a chilled sugar-rimmed glass.",
     "inventoryNote": "From your inventory: Deep Eddy Lemon; La Belle Triple Sec. Pick up: Lemon, simple syrup.",
     "published": true,
-    "photo": "assets/cocktail-artwork/lemon-drop.svg"
+    "photo": "assets/cocktail-artwork/lemon-drop.jpg"
   },
   {
     "id": "cosmopolitan",
@@ -359,7 +359,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake hard with ice and strain into chilled coupe.",
     "inventoryNote": "From your inventory: Grey Goose or Tito’s; La Belle Triple Sec. Pick up: Cranberry juice, lime.",
     "published": true,
-    "photo": "assets/cocktail-artwork/cosmopolitan.svg"
+    "photo": "assets/cocktail-artwork/cosmopolitan.jpg"
   },
   {
     "id": "showgirl",
@@ -379,7 +379,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake first three ingredients with ice. Strain into chilled glass, add grenadine, garnish with cherry.",
     "inventoryNote": "From your inventory: Grey Goose or Tito’s (add vanilla); Disaronno; pineapple; grenadine. Pick up: Vanilla vodka.",
     "published": true,
-    "photo": "assets/cocktail-artwork/showgirl.svg"
+    "photo": "assets/cocktail-artwork/showgirl.jpg"
   },
   {
     "id": "espresso",
