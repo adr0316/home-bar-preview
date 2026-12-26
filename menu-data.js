@@ -569,7 +569,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake hard with ice until foamy. Double-strain into chilled coupe.",
     "inventoryNote": "From your inventory: Tito’s or Grey Goose; Kahlúa Especial; espresso. Pick up: Coffee beans, simple syrup.",
     "published": true,
-    "photo": "assets/cocktail-artwork/espresso-martini.svg"
+    "photo": "assets/cocktail-artwork/espresso-martini.jpg"
   },
   {
     "id": "baileys-espresso",
@@ -587,7 +587,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake briefly with ice and strain over fresh ice.",
     "inventoryNote": "From your inventory: Baileys Espresso Crème.",
     "published": true,
-    "photo": "assets/cocktail-artwork/baileys-espresso.svg"
+    "photo": "assets/cocktail-artwork/baileys-espresso.jpg"
   },
   {
     "id": "coffee-white-russian",
@@ -606,7 +606,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Build vodka and liqueur over ice. Float cream and stir to taste.",
     "inventoryNote": "From your inventory: Tito’s or Grey Goose; Kahlúa Especial. Pick up: Heavy cream or half-and-half.",
     "published": true,
-    "photo": "assets/cocktail-artwork/coffee-white-russian.svg"
+    "photo": "assets/cocktail-artwork/coffee-white-russian.jpg"
   },
   {
     "id": "irish-coffee",
@@ -625,7 +625,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Warm mug. Stir whiskey and sugar into coffee; float cream over a spoon.",
     "inventoryNote": "From your inventory: Jameson; coffee. Pick up: Brown sugar, heavy cream.",
     "published": true,
-    "photo": "assets/cocktail-artwork/irish-coffee.svg"
+    "photo": "assets/cocktail-artwork/irish-coffee.jpg"
   },
   {
     "id": "espresso-old-fashioned",
@@ -644,7 +644,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir with ice. Strain over a large cube; express orange peel.",
     "inventoryNote": "From your inventory: Angel’s Envy; Kahlúa; orange bitters. Pick up: Orange peel.",
     "published": true,
-    "photo": "assets/cocktail-artwork/espresso-old-fashioned.svg"
+    "photo": "assets/cocktail-artwork/espresso-old-fashioned.jpg"
   },
   {
     "id": "mudslide",
@@ -663,7 +663,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake briefly with ice and strain over fresh ice.",
     "inventoryNote": "From your inventory: Tito’s; Kahlúa; Baileys Espresso Crème. Pick up: Irish cream.",
     "published": true,
-    "photo": "assets/cocktail-artwork/mudslide.svg"
+    "photo": "assets/cocktail-artwork/mudslide.jpg"
   },
   {
     "id": "pistachio-espresso",
@@ -682,7 +682,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake vigorously with ice and fine-strain into chilled coupe.",
     "inventoryNote": "From your inventory: Vodka; Kahlúa; Fabrizia Pistachio Cream. Pick up: Coffee beans (garnish).",
     "published": true,
-    "photo": "assets/cocktail-artwork/pistachio-espresso.svg"
+    "photo": "assets/cocktail-artwork/pistachio-espresso.jpg"
   },
   {
     "id": "skrewball-coffee",
@@ -701,7 +701,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake hard with ice and strain into chilled coupe.",
     "inventoryNote": "From your inventory: Skrewball; Kahlúa; espresso. Pick up: Coffee beans.",
     "published": true,
-    "photo": "assets/cocktail-artwork/skrewball-coffee.svg"
+    "photo": "assets/cocktail-artwork/skrewball-coffee.jpg"
   },
   {
     "id": "brandy-coffee",
@@ -720,7 +720,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir brandy and sugar into hot coffee. Add a small cream cap if desired.",
     "inventoryNote": "From your inventory: Hennessy Pure White; coffee. Pick up: Sugar, whipped cream.",
     "published": true,
-    "photo": "assets/cocktail-artwork/brandy-coffee.svg"
+    "photo": "assets/cocktail-artwork/brandy-coffee.jpg"
   },
   {
     "id": "espresso-churro",
@@ -738,7 +738,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake with ice and strain into chilled coupe. Dust with cinnamon.",
     "inventoryNote": "From your inventory: Member’s Mark Cinnamon Churro; vodka; espresso. Pick up: Ground cinnamon optional.",
     "published": true,
-    "photo": "assets/cocktail-artwork/espresso-churro.svg"
+    "photo": "assets/cocktail-artwork/espresso-churro.jpg"
   },
   {
     "id": "smoked-old-fashioned",
