@@ -1131,7 +1131,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir syrup into espresso. Add steamed milk and dust with cinnamon.",
     "inventoryNote": "From your inventory: Coffee beans. Pick up: Milk, pumpkin spice syrup, cinnamon.",
     "published": true,
-    "photo": "assets/cocktail-artwork/pumpkin-spice-latte.svg"
+    "photo": "assets/cocktail-artwork/pumpkin-spice-latte.jpg"
   },
   {
     "id": "peppermint-mocha",
@@ -1150,7 +1150,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir cocoa and syrup into espresso. Add steamed milk; top with cocoa.",
     "inventoryNote": "From your inventory: Coffee beans. Pick up: Milk, cocoa, peppermint syrup.",
     "published": true,
-    "photo": "assets/cocktail-artwork/peppermint-mocha.svg"
+    "photo": "assets/cocktail-artwork/peppermint-mocha.jpg"
   },
   {
     "id": "cranberry-sparkler",
@@ -1168,7 +1168,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Add cranberry to flute; top slowly with chilled sparkling wine.",
     "inventoryNote": "From your inventory: Sparkling wine. Pick up: Cranberry juice, orange.",
     "published": true,
-    "photo": "assets/cocktail-artwork/cranberry-sparkler.svg"
+    "photo": "assets/cocktail-artwork/cranberry-sparkler.jpg"
   },
   {
     "id": "apple-cider-old-fashioned",
@@ -1187,7 +1187,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir with ice until chilled. Strain over large cube; garnish with apple.",
     "inventoryNote": "From your inventory: Angel’s Envy; orange bitters. Pick up: Apple cider, maple syrup, apple.",
     "published": true,
-    "photo": "assets/cocktail-artwork/apple-cider-old-fashioned.svg"
+    "photo": "assets/cocktail-artwork/apple-cider-old-fashioned.jpg"
   },
   {
     "id": "gingerbread-irish-coffee",
@@ -1207,7 +1207,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir whiskey, sugar and spice into hot coffee. Top with cream.",
     "inventoryNote": "From your inventory: Jameson; coffee. Pick up: Brown sugar, spice, whipped cream.",
     "published": true,
-    "photo": "assets/cocktail-artwork/gingerbread-irish-coffee.svg"
+    "photo": "assets/cocktail-artwork/gingerbread-irish-coffee.jpg"
   },
   {
     "id": "spiced-pear-spritz",
@@ -1226,7 +1226,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Build over ice in wine glass; stir gently and add cinnamon.",
     "inventoryNote": "From your inventory: Sparkling wine or Moscato d’Asti. Pick up: Pear nectar, lemon, cinnamon.",
     "published": true,
-    "photo": "assets/cocktail-artwork/spiced-pear-spritz.svg"
+    "photo": "assets/cocktail-artwork/spiced-pear-spritz.jpg"
   },
   {
     "id": "cranberry-ginger-mule",
@@ -1245,7 +1245,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Build over ice and stir. Omit vodka for zero-proof.",
     "inventoryNote": "From your inventory: Vodka optional. Pick up: Cranberry, ginger beer, lime.",
     "published": true,
-    "photo": "assets/cocktail-artwork/cranberry-ginger-mule.svg"
+    "photo": "assets/cocktail-artwork/cranberry-ginger-mule.jpg"
   },
   {
     "id": "hot-buttered-rum",
@@ -1265,7 +1265,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir butter, sugar and spice in warm mug. Add rum and hot water; stir.",
     "inventoryNote": "From your inventory: Brugal Superior Añejo or Carta Fuego. Pick up: Butter, brown sugar, cinnamon.",
     "published": true,
-    "photo": "assets/cocktail-artwork/hot-buttered-rum.svg"
+    "photo": "assets/cocktail-artwork/hot-buttered-rum.jpg"
   },
   {
     "id": "chocolate-orange-martini",
@@ -1284,7 +1284,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake with ice and strain into chilled glass; garnish with orange zest.",
     "inventoryNote": "From your inventory: Grey Goose or Tito’s; La Belle Triple Sec. Pick up: Chocolate liqueur, cream, orange.",
     "published": true,
-    "photo": "assets/cocktail-artwork/chocolate-orange-martini.svg"
+    "photo": "assets/cocktail-artwork/chocolate-orange-martini.jpg"
   },
   {
     "id": "midsummer-berry-spritz",
@@ -1303,7 +1303,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Muddle berries, add ice and lemon, St‑Germain and wine. Stir gently.",
     "inventoryNote": "From your inventory: St‑Germain; sparkling wine. Pick up: Raspberries, lemon.",
     "published": true,
-    "photo": "assets/cocktail-artwork/midsummer-berry-spritz.svg"
+    "photo": "assets/cocktail-artwork/midsummer-berry-spritz.jpg"
   },
   {
     "id": "chai-espresso-tonic",
@@ -1322,6 +1322,6 @@ window.HOME_BAR_DRINKS=[
     "method": "Build chai and tonic over ice. Slowly pour espresso over the top.",
     "inventoryNote": "From your inventory: Coffee beans. Pick up: Chai concentrate, tonic water.",
     "published": true,
-    "photo": "assets/cocktail-artwork/chai-espresso-tonic.svg"
+    "photo": "assets/cocktail-artwork/chai-espresso-tonic.jpg"
   }
 ];
