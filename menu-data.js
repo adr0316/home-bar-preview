@@ -1323,5 +1323,205 @@ window.HOME_BAR_DRINKS=[
     "inventoryNote": "From your inventory: Coffee beans. Pick up: Chai concentrate, tonic water.",
     "published": true,
     "photo": "assets/cocktail-artwork/chai-espresso-tonic.jpg"
+  },
+  {
+    "id": "gingerbread-espresso-martini",
+    "name": "Gingerbread Espresso Martini",
+    "section": "Seasonal Collection",
+    "category": "Seasonal",
+    "collection": "Seasonal Sips",
+    "glass": "Gold-rimmed coupe",
+    "description": "A silky espresso martini with creamy gingerbread spice and roasted coffee notes.",
+    "ingredients": [
+      "1 oz vodka",
+      "1 oz Granny’s Gingerbread Cream",
+      "1 oz fresh espresso",
+      "½ oz Kahlúa",
+      "Cinnamon or coffee beans (garnish)"
+    ],
+    "method": "Shake vigorously with ice and double-strain into a chilled coupe. Garnish with cinnamon or coffee beans.",
+    "inventoryNote": "From your inventory: Vodka; Granny’s Gingerbread Cream; Kahlúa; fresh espresso. Pick up if needed: Cinnamon.",
+    "published": true,
+    "photo": "assets/cocktail-artwork/gingerbread-espresso-martini.jpg"
+  },
+  {
+    "id": "fireside-gingerbread",
+    "name": "Fireside Gingerbread",
+    "section": "Seasonal Collection",
+    "category": "Seasonal",
+    "collection": "Seasonal Sips",
+    "glass": "Rocks",
+    "description": "Bourbon warmth, gingerbread cream and chocolate bitters for a cozy winter sip.",
+    "ingredients": [
+      "1½ oz Angel’s Envy Bourbon",
+      "¾ oz Granny’s Gingerbread Cream",
+      "2 dashes chocolate bitters",
+      "Cinnamon (garnish)"
+    ],
+    "method": "Shake briefly with ice and strain over fresh ice in a rocks glass. Dust lightly with cinnamon.",
+    "inventoryNote": "From your inventory: Angel’s Envy; Granny’s Gingerbread Cream; chocolate bitters. Pick up if needed: Cinnamon.",
+    "published": true,
+    "photo": "assets/cocktail-artwork/fireside-gingerbread.jpg"
+  },
+  {
+    "id": "santas-cookie-martini",
+    "name": "Santa’s Cookie Martini",
+    "section": "Seasonal Collection",
+    "category": "Seasonal",
+    "collection": "Seasonal Sips",
+    "glass": "Martini",
+    "description": "A sweet cookie-inspired martini with gingerbread, cake vodka and almond liqueur.",
+    "ingredients": [
+      "1 oz Birthday Cake Vodka",
+      "1½ oz Granny’s Gingerbread Cream",
+      "¼ oz Disaronno",
+      "Crushed gingerbread cookies (optional rim)"
+    ],
+    "method": "Shake with ice and strain into a chilled martini glass. Optionally rim with crushed gingerbread cookies.",
+    "inventoryNote": "From your inventory: Birthday Cake Vodka; Granny’s Gingerbread Cream; Disaronno. Pick up if needed: Gingerbread cookies.",
+    "published": true,
+    "photo": "assets/cocktail-artwork/santas-cookie-martini.jpg"
+  },
+  {
+    "id": "gingerbread-hot-cocoa",
+    "name": "Gingerbread Hot Cocoa",
+    "section": "Seasonal Collection",
+    "category": "Seasonal",
+    "collection": "Seasonal Sips",
+    "glass": "Seasonal mug",
+    "description": "Rich hot chocolate with gingerbread cream, cinnamon and whipped cream.",
+    "ingredients": [
+      "1½ oz Granny’s Gingerbread Cream",
+      "5 oz prepared hot chocolate",
+      "Whipped cream",
+      "Cinnamon"
+    ],
+    "method": "Prepare the hot chocolate, remove it from the heat, stir in the liqueur and top with whipped cream and cinnamon.",
+    "inventoryNote": "From your inventory: Granny’s Gingerbread Cream. Pick up if needed: Hot chocolate, whipped cream, cinnamon.",
+    "published": true,
+    "photo": "assets/cocktail-artwork/gingerbread-hot-cocoa.jpg"
+  },
+  {
+    "id": "christmas-eve-old-fashioned",
+    "name": "Christmas Eve Old Fashioned",
+    "section": "Seasonal Collection",
+    "category": "Seasonal",
+    "collection": "Seasonal Sips",
+    "glass": "Rocks",
+    "description": "A whiskey-forward bourbon cocktail with maple and chocolate-orange bitters.",
+    "ingredients": [
+      "2 oz bourbon",
+      "¼ oz maple syrup",
+      "2 dashes chocolate bitters",
+      "1 dash orange bitters",
+      "Orange peel"
+    ],
+    "method": "Stir with ice and strain over one large cube. Express the orange peel over the glass. Optional smoke finish.",
+    "inventoryNote": "From your inventory: Bourbon; chocolate bitters; orange bitters. Pick up if needed: Maple syrup, fresh orange.",
+    "published": true,
+    "photo": "assets/cocktail-artwork/christmas-eve-old-fashioned.jpg"
+  },
+  {
+    "id": "merry-margarita",
+    "name": "Merry Margarita",
+    "section": "Seasonal Collection",
+    "category": "Seasonal",
+    "collection": "Seasonal Sips",
+    "glass": "Rocks",
+    "description": "A festive cranberry margarita with tequila, fresh lime and a salted rim.",
+    "ingredients": [
+      "1½ oz blanco tequila",
+      "½ oz triple sec",
+      "1 oz cranberry juice",
+      "¾ oz lime juice",
+      "¼ oz simple syrup",
+      "Salt (rim)",
+      "Cranberries and lime (garnish)"
+    ],
+    "method": "Shake with ice and strain into a salt-rimmed rocks glass. Garnish with cranberries and lime.",
+    "inventoryNote": "From your inventory: Blanco tequila; triple sec; simple syrup. Pick up if needed: Cranberry juice, lime, cranberries, salt.",
+    "published": true,
+    "photo": "assets/cocktail-artwork/merry-margarita.jpg"
+  },
+  {
+    "id": "under-the-mistletoe",
+    "name": "Under the Mistletoe",
+    "section": "Seasonal Collection",
+    "category": "Seasonal",
+    "collection": "Seasonal Sips",
+    "glass": "Wine glass",
+    "description": "Cranberry, elderflower and bubbles with a fragrant rosemary garnish.",
+    "ingredients": [
+      "½ oz St-Germain Elderflower Liqueur",
+      "1 oz cranberry juice",
+      "3 oz sparkling wine",
+      "1 oz club soda",
+      "Fresh rosemary and cranberries (garnish)"
+    ],
+    "method": "Build over ice in a wine glass. Garnish with fresh rosemary and cranberries.",
+    "inventoryNote": "From your inventory: St-Germain; sparkling wine. Pick up if needed: Cranberry juice, club soda, rosemary, cranberries.",
+    "published": true,
+    "photo": "assets/cocktail-artwork/under-the-mistletoe.jpg"
+  },
+  {
+    "id": "winter-rum-punch",
+    "name": "Winter Rum Punch",
+    "section": "Seasonal Collection",
+    "category": "Seasonal",
+    "collection": "Seasonal Sips",
+    "glass": "Highball",
+    "description": "A festive tropical combination of aged rum, pineapple, cranberry and lime.",
+    "ingredients": [
+      "1½ oz Brugal Añejo Rum",
+      "1½ oz pineapple juice",
+      "1 oz cranberry juice",
+      "½ oz lime juice",
+      "¼ oz grenadine",
+      "Orange slice or cinnamon stick (garnish)"
+    ],
+    "method": "Shake with ice and pour into a highball. Garnish with an orange slice or cinnamon stick.",
+    "inventoryNote": "From your inventory: Brugal Añejo; pineapple juice; grenadine. Pick up if needed: Cranberry juice, lime, orange or cinnamon stick.",
+    "published": true,
+    "photo": "assets/cocktail-artwork/winter-rum-punch.jpg"
+  },
+  {
+    "id": "christmas-cinnamon-kiss",
+    "name": "Christmas Cinnamon Kiss",
+    "section": "Seasonal Collection",
+    "category": "Seasonal",
+    "collection": "Seasonal Sips",
+    "glass": "Coupe",
+    "description": "An indulgent cinnamon and almond dessert cocktail with a sweet spiced rim.",
+    "ingredients": [
+      "1 oz vanilla or Birthday Cake Vodka",
+      "1½ oz Cinnamon Churro Cream Liqueur",
+      "¼ oz Disaronno",
+      "Cinnamon sugar (rim)"
+    ],
+    "method": "Shake with ice and strain into a cinnamon-sugar-rimmed coupe.",
+    "inventoryNote": "From your inventory: Birthday Cake Vodka; Cinnamon Churro Cream Liqueur; Disaronno. Pick up if needed: Cinnamon, sugar.",
+    "published": true,
+    "photo": "assets/cocktail-artwork/christmas-cinnamon-kiss.jpg"
+  },
+  {
+    "id": "snowed-in-toddy",
+    "name": "Snowed-In Toddy",
+    "section": "Seasonal Collection",
+    "category": "Seasonal",
+    "collection": "Seasonal Sips",
+    "glass": "Footed mug",
+    "description": "A warming Irish whiskey toddy with honey, fresh lemon and cinnamon.",
+    "ingredients": [
+      "1½ oz Jameson",
+      "½ oz fresh lemon juice",
+      "2 tsp honey",
+      "4 oz hot water",
+      "Cinnamon stick",
+      "Lemon (garnish)"
+    ],
+    "method": "Stir together in a warmed footed mug and garnish with the cinnamon stick and lemon.",
+    "inventoryNote": "From your inventory: Jameson. Pick up if needed: Lemon, honey, cinnamon stick.",
+    "published": true,
+    "photo": "assets/cocktail-artwork/snowed-in-toddy.jpg"
   }
 ];
