@@ -232,11 +232,6 @@ body.is-home{
  font:normal 11px Georgia,serif;color:#e8ba70;
 }
 .home-landing .tile-favorites .tile-symbol{font:normal 105px/190px Georgia,serif;color:#d9ad62;text-align:center;text-shadow:0 0 22px #795327}
-.home-landing .tile-zero img{filter:hue-rotate(103deg) saturate(.6)}
-.home-landing .tile-seasonal img{filter:hue-rotate(35deg) saturate(1.3)}
-.home-landing .tile-afterdark img{filter:sepia(.65) saturate(1.4) brightness(.78)}
-.home-landing .tile-smoked img{filter:sepia(.45) brightness(.85)}
-.home-landing .tile-premium img{filter:sepia(.6) contrast(1.15)}
 .home-landing .home-search{max-width:680px;margin:24px auto 14px;padding:0 13px}
 .home-landing .home-search label{display:block;font:normal 11px Georgia,serif;letter-spacing:2.3px;color:#e7bc70;margin:0 0 9px}
 .home-landing .home-search-field{
