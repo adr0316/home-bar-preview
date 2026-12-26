@@ -395,7 +395,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Grind fresh, dose the portafilter and extract a double shot.",
     "inventoryNote": "From your inventory: Coffee beans.",
     "published": true,
-    "photo": "assets/cocktail-artwork/espresso.svg"
+    "photo": "assets/cocktail-artwork/espresso.jpg"
   },
   {
     "id": "americano",
@@ -412,7 +412,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Pull a double espresso and add hot water to your preferred strength.",
     "inventoryNote": "From your inventory: Coffee beans.",
     "published": true,
-    "photo": "assets/cocktail-artwork/americano.svg"
+    "photo": "assets/cocktail-artwork/americano.jpg"
   },
   {
     "id": "long-black",
@@ -429,7 +429,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Pour hot water into a cup, then extract espresso over it.",
     "inventoryNote": "From your inventory: Coffee beans.",
     "published": true,
-    "photo": "assets/cocktail-artwork/long-black.svg"
+    "photo": "assets/cocktail-artwork/long-black.jpg"
   },
   {
     "id": "lungo",
@@ -445,7 +445,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Use the machine’s lungo setting or extend extraction to your preference.",
     "inventoryNote": "From your inventory: Coffee beans.",
     "published": true,
-    "photo": "assets/cocktail-artwork/lungo.svg"
+    "photo": "assets/cocktail-artwork/lungo.jpg"
   },
   {
     "id": "iced-americano",
@@ -463,7 +463,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Fill a glass with ice and water. Pour espresso over it.",
     "inventoryNote": "From your inventory: Coffee beans.",
     "published": true,
-    "photo": "assets/cocktail-artwork/iced-americano.svg"
+    "photo": "assets/cocktail-artwork/iced-americano.jpg"
   },
   {
     "id": "cappuccino",
@@ -480,7 +480,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Pull espresso. Steam milk to a glossy texture; pour and finish with foam.",
     "inventoryNote": "From your inventory: Coffee beans. Pick up: Milk.",
     "published": true,
-    "photo": "assets/cocktail-artwork/cappuccino.svg"
+    "photo": "assets/cocktail-artwork/cappuccino.jpg"
   },
   {
     "id": "latte",
@@ -497,7 +497,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Pull espresso. Steam milk until silky and pour over espresso.",
     "inventoryNote": "From your inventory: Coffee beans. Pick up: Milk or creamer.",
     "published": true,
-    "photo": "assets/cocktail-artwork/latte.svg"
+    "photo": "assets/cocktail-artwork/latte.jpg"
   },
   {
     "id": "cortado",
@@ -514,7 +514,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Pull double espresso and top with equal amount of steamed milk.",
     "inventoryNote": "From your inventory: Coffee beans. Pick up: Milk.",
     "published": true,
-    "photo": "assets/cocktail-artwork/cortado.svg"
+    "photo": "assets/cocktail-artwork/cortado.jpg"
   },
   {
     "id": "iced-latte",
@@ -533,7 +533,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Fill a glass with ice and milk. Add espresso; spoon cold foam over top.",
     "inventoryNote": "From your inventory: Coffee beans. Pick up: Milk or creamer, cold foam.",
     "published": true,
-    "photo": "assets/cocktail-artwork/iced-latte.svg"
+    "photo": "assets/cocktail-artwork/iced-latte.jpg"
   },
   {
     "id": "affogato",
@@ -550,7 +550,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Place ice cream in chilled bowl. Pour freshly pulled espresso over and serve.",
     "inventoryNote": "From your inventory: Coffee beans. Pick up: Vanilla ice cream.",
     "published": true,
-    "photo": "assets/cocktail-artwork/affogato.svg"
+    "photo": "assets/cocktail-artwork/affogato.jpg"
   },
   {
     "id": "espresso-martini",
