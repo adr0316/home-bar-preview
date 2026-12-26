@@ -757,7 +757,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir with ice, strain over large cube. If using a cocktail smoker, smoke briefly per its instructions.",
     "inventoryNote": "From your inventory: Angel’s Envy; orange bitters. Pick up: Smoker and wood chips if not owned, orange.",
     "published": true,
-    "photo": "assets/cocktail-artwork/smoked-old-fashioned.svg"
+    "photo": "assets/cocktail-artwork/smoked-old-fashioned.jpg"
   },
   {
     "id": "smoked-godfather",
@@ -775,7 +775,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Build over ice and stir. Briefly smoke under a cloche if using smoker.",
     "inventoryNote": "From your inventory: Johnnie Walker or Glenlivet; Disaronno. Pick up: Cocktail smoker and chips optional.",
     "published": true,
-    "photo": "assets/cocktail-artwork/smoked-godfather.svg"
+    "photo": "assets/cocktail-artwork/smoked-godfather.jpg"
   },
   {
     "id": "smoked-maple-bourbon",
@@ -794,7 +794,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir with ice, strain over large cube; smoke briefly if equipped.",
     "inventoryNote": "From your inventory: Angel’s Envy; orange bitters. Pick up: Maple syrup, smoker optional, orange.",
     "published": true,
-    "photo": "assets/cocktail-artwork/smoked-maple-bourbon.svg"
+    "photo": "assets/cocktail-artwork/smoked-maple-bourbon.jpg"
   },
   {
     "id": "smoked-penicillin",
@@ -813,7 +813,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake first three with ice. Strain over ice and float peated Scotch. Optional brief smoke.",
     "inventoryNote": "From your inventory: Johnnie Walker Black; Laphroaig Quarter Cask. Pick up: Lemon, honey, ginger, smoker optional.",
     "published": true,
-    "photo": "assets/cocktail-artwork/smoked-penicillin.svg"
+    "photo": "assets/cocktail-artwork/smoked-penicillin.jpg"
   },
   {
     "id": "smoked-pineapple-rum",
@@ -832,7 +832,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake with ice and strain over fresh ice. Add brief smoke under cloche if desired.",
     "inventoryNote": "From your inventory: Carta Fuego; Dole pineapple. Pick up: Lime, smoker optional.",
     "published": true,
-    "photo": "assets/cocktail-artwork/smoked-pineapple-rum.svg"
+    "photo": "assets/cocktail-artwork/smoked-pineapple-rum.jpg"
   },
   {
     "id": "smoked-mezcal-margarita",
@@ -851,7 +851,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake with ice and strain over fresh ice in salt-rimmed glass. Smoke optional.",
     "inventoryNote": "From your inventory: Casamigos Mezcal; DeLeon Blanco; La Belle Triple Sec. Pick up: Lime, salt, smoker optional.",
     "published": true,
-    "photo": "assets/cocktail-artwork/smoked-mezcal-margarita.svg"
+    "photo": "assets/cocktail-artwork/smoked-mezcal-margarita.jpg"
   },
   {
     "id": "smoked-skrewball",
@@ -870,7 +870,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir with ice and strain over a large cube. Add brief smoke if desired.",
     "inventoryNote": "From your inventory: Skrewball; Angel’s Envy; King Floyd Chocolate Bitters. Pick up: Smoker and chips optional.",
     "published": true,
-    "photo": "assets/cocktail-artwork/smoked-skrewball.svg"
+    "photo": "assets/cocktail-artwork/smoked-skrewball.jpg"
   },
   {
     "id": "smoked-chocolate-manhattan",
@@ -888,7 +888,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir with ice, strain into chilled coupe. Briefly smoke empty coupe if desired.",
     "inventoryNote": "From your inventory: Angel’s Envy; King Floyd Chocolate Bitters. Pick up: Sweet vermouth, smoker optional.",
     "published": true,
-    "photo": "assets/cocktail-artwork/smoked-chocolate-manhattan.svg"
+    "photo": "assets/cocktail-artwork/smoked-chocolate-manhattan.jpg"
   },
   {
     "id": "smoked-peach-bourbon",
@@ -907,7 +907,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake with ice and strain over fresh ice. Smoke briefly if desired.",
     "inventoryNote": "From your inventory: Angel’s Envy; De Kuyper Peachtree. Pick up: Lemon, smoker optional.",
     "published": true,
-    "photo": "assets/cocktail-artwork/smoked-peach-bourbon.svg"
+    "photo": "assets/cocktail-artwork/smoked-peach-bourbon.jpg"
   },
   {
     "id": "smoked-coffee",
@@ -926,7 +926,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Stir together in a warm mug. If smoker is food-safe for drinks, smoke empty mug briefly before pouring.",
     "inventoryNote": "From your inventory: Coffee; Angel’s Envy; King Floyd Chocolate Bitters. Pick up: Coffee smoker optional.",
     "published": true,
-    "photo": "assets/cocktail-artwork/smoked-coffee.svg"
+    "photo": "assets/cocktail-artwork/smoked-coffee.jpg"
   },
   {
     "id": "ginger-citrus-fizz",
