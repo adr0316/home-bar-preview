@@ -944,7 +944,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Build over ice, add lime and stir gently.",
     "inventoryNote": "From your inventory: Canada Dry ginger ale. Pick up: Lime.",
     "published": true,
-    "photo": "assets/cocktail-artwork/ginger-citrus-fizz.svg"
+    "photo": "assets/cocktail-artwork/ginger-citrus-fizz.jpg"
   },
   {
     "id": "pineapple-sunset",
@@ -963,7 +963,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake pineapple and lime with ice. Pour over ice; drizzle grenadine.",
     "inventoryNote": "From your inventory: Dole pineapple; Giroux grenadine. Pick up: Lime.",
     "published": true,
-    "photo": "assets/cocktail-artwork/pineapple-sunset.svg"
+    "photo": "assets/cocktail-artwork/pineapple-sunset.jpg"
   },
   {
     "id": "arnold-palmer-citrus",
@@ -982,7 +982,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Pour over ice and add lemonade to taste.",
     "inventoryNote": "From your inventory: Arizona Arnold Palmer Lite. Pick up: Lemonade or lemon and syrup.",
     "published": true,
-    "photo": "assets/cocktail-artwork/arnold-palmer-citrus.svg"
+    "photo": "assets/cocktail-artwork/arnold-palmer-citrus.jpg"
   },
   {
     "id": "cola-lime",
@@ -1000,7 +1000,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Fill with ice, add lime and top with cola.",
     "inventoryNote": "From your inventory: Coca-Cola Zero. Pick up: Lime.",
     "published": true,
-    "photo": "assets/cocktail-artwork/cola-lime.svg"
+    "photo": "assets/cocktail-artwork/cola-lime.jpg"
   },
   {
     "id": "cherry-pepper-fizz",
@@ -1019,7 +1019,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Pour soda over ice, add grenadine, stir lightly and garnish.",
     "inventoryNote": "From your inventory: Dr Pepper; grenadine; Luxardo cherries.",
     "published": true,
-    "photo": "assets/cocktail-artwork/cherry-pepper-fizz.svg"
+    "photo": "assets/cocktail-artwork/cherry-pepper-fizz.jpg"
   },
   {
     "id": "sparkling-peach",
@@ -1037,7 +1037,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Add purée and lemon to flute. Top with sparkling water; stir gently.",
     "inventoryNote": "Pick up: Peach, sparkling water, lemon.",
     "published": true,
-    "photo": "assets/cocktail-artwork/sparkling-peach.svg"
+    "photo": "assets/cocktail-artwork/sparkling-peach.jpg"
   },
   {
     "id": "coconut-pineapple",
@@ -1056,7 +1056,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Shake ingredients with ice until frothy and pour.",
     "inventoryNote": "From your inventory: Dole pineapple juice. Pick up: Coconut milk, lime.",
     "published": true,
-    "photo": "assets/cocktail-artwork/coconut-pineapple.svg"
+    "photo": "assets/cocktail-artwork/coconut-pineapple.jpg"
   },
   {
     "id": "strawberry-lemonade",
@@ -1075,7 +1075,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Muddle berries with syrup and lemon. Add ice and sparkling water; stir.",
     "inventoryNote": "Pick up: Strawberries, lemon, syrup, sparkling water.",
     "published": true,
-    "photo": "assets/cocktail-artwork/strawberry-lemonade.svg"
+    "photo": "assets/cocktail-artwork/strawberry-lemonade.jpg"
   },
   {
     "id": "elderflower-garden",
@@ -1094,7 +1094,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Build over ice, stir and garnish with cucumber.",
     "inventoryNote": "From your inventory: St‑Germain for alcoholic variation. Pick up: Elderflower cordial, lemon, sparkling water, cucumber.",
     "published": true,
-    "photo": "assets/cocktail-artwork/elderflower-garden.svg"
+    "photo": "assets/cocktail-artwork/elderflower-garden.jpg"
   },
   {
     "id": "mango-lime-soda",
@@ -1113,7 +1113,7 @@ window.HOME_BAR_DRINKS=[
     "method": "Pour nectar and lime over ice, top with sparkling water and stir.",
     "inventoryNote": "Pick up: Mango nectar, lime, sparkling water.",
     "published": true,
-    "photo": "assets/cocktail-artwork/mango-lime-soda.svg"
+    "photo": "assets/cocktail-artwork/mango-lime-soda.jpg"
   },
   {
     "id": "pumpkin-spice-latte",
